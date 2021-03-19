@@ -18,8 +18,8 @@ A play-testing session was held by myself with some of my peers to see how I cou
 * The music stops after a while. (addressed by ensuring the music was looping)
 
 ## **Controls**
-Player Movement controlled with - WASD
-Player Jump - Space
+* Player Movement controlled with - WASD
+* Player Jump - Space
 
 ## **References**
 1. All game assets were collected from Open Game Art - https://opengameart.org/
