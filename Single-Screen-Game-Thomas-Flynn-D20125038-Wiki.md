@@ -7,7 +7,7 @@ Single screen games are most commonly found in arcades. Players usually understa
 The story is a simple one. It follows a young King on his adventure to recapture his lost treasure, but first he must conquer the infested dungeons below his land to get there. This is all portrayed through the level design. Beginning in the bright forest, the player is introduced to all of the difficulties they will face; physical obstacles (jumping tutorial), lava (environmental hazards tutorial, and patrolling enemies (enemy tutorial). After making it past each of these individually, the player is teleported to the depths of the underground dungeons where to must conquer all of these dangers to reach their treasure. The player is temporarily teleported back to the forest level to unlock a door to the next portal. This is to reinforce the player is progressing.
 
 ### **Level Design Sketches**
-
+https://imgur.com/a/JAU87fR
 
 ## **Play-testing**
 
