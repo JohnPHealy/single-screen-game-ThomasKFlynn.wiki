@@ -1,4 +1,4 @@
-**# Welcome to my Single Screen Game Wiki!**
+**Welcome to my Single Screen Game Wiki!**
 
 Single screen games are most commonly found in arcades. Players usually understand the entire map very quickly in these single screen games and the enjoyment then comes from mastering the controls. With my single screen game I wanted to see how much of an adventure I could fit on one screen! This would hopefully keep the player engaged for longer periods of time. To do this, I first made the camera zoom far out. Then I implemented a magnifying glass type effect on the mouse position which the player would have to use to inspect what was coming up next. The player would use this magnifying glass to keep track of the player, and explore what is coming up next. There are even some teleportation spots the character must go through which forces the player to use the magnifying glass to relocate their character in-game to continue. Having to take control of the character with button presses on the keyboard, and follow along with the mouse is also reminiscent of button plus joystick controls of the arcade games which inspired this design.
 
