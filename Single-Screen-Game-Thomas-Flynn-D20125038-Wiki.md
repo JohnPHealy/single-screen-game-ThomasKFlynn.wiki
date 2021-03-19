@@ -22,6 +22,6 @@ Player Movement controlled with - WASD
 Player Jump - Space
 
 ## **References**
-All game assets were collected from Open Game Art - https://opengameart.org/
-All Sound effects were collected from Envato Elements - https://elements.envato.com/
-Magnifying Glass code was heavily taken from sample code found here - https://www.theappguruz.com/blog/magnify-glass-effect-in-unity
+1. All game assets were collected from Open Game Art - https://opengameart.org/
+2. All Sound effects were collected from Envato Elements - https://elements.envato.com/
+3. Magnifying Glass code was heavily taken from sample code found here - https://www.theappguruz.com/blog/magnify-glass-effect-in-unity
